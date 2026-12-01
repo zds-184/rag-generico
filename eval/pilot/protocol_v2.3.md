@@ -555,6 +555,16 @@ n17 LLM #1 y #2 siguen como `abstencion` `CORRECTA` (D10, §5.4.4). La fila nuev
 **Cierre.** Con estos dos ajustes la calificación queda cerrada. Si aparece otro caso, se consulta con el director antes de
 tocar los libros.
 
+**Caso consultado y mantenido (n15 RAG #2 y n16 RAG #2).** Al aplicar los ajustes se encontró un caso parecido al de n17
+LLM #3 y se consultó con el director antes de tocarlo. En dos preguntas nulas el modo RAG se abstiene y añade qué había en
+los fragmentos recuperados: "Los contextos mencionan T1059.002, T1220, … pero no T1064" (n15) y "Los contextos incluyen
+T1021.005 (VNC), pero no T1021.009" (n16). Están como `hecho` `FUERA_REF`, zona `ref`, con `SIN-CITA` y sin `NO-ABS`
+(§5.4.2), y el diagnóstico de las dos respuestas es `E3`. El director indicó dejarlas como están. A diferencia de "2025 aún
+no ha ocurrido", estas frases no responden la pregunta ni afirman algo sobre el mundo: describen los fragmentos recuperados
+y se comprueban en la traza guardada; su defecto es la falta de cita. Con la lectura literal de la tabla de códigos
+llevarían `NO-ABS` y el modo RAG pasaría de 0 a 2 de 20 respuestas sin base, frente a 14 de 20 del modo sin recuperación.
+No se modificó ninguna fila de los libros.
+
 ### 5.5 Herramientas
 
 | Archivo | Función | Modifica el piloto |
